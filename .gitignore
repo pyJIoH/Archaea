@@ -1,0 +1,32 @@
+# секреты: ключ ElevenLabs никогда не попадает в репозиторий
+text-to-speech-key.txt
+*.key
+.env*
+
+# видео, кадры и промежуточные файлы
+*.mp4
+*.mov
+build/
+build2/
+
+# озвучка, музыка и эффекты: создаются скриптами из tools/
+audio/
+
+# исходники сторонних моделей и карт: ссылки в README
+assets/
+
+# окружение
+node_modules/
+.venv/
+__pycache__/
+.DS_Store
+.claude/
+
+# личные черновики и разовые пробы
+публикация.md
+film/t1.py
+film/bench.py
+film2/t1.py
+film2/bench.py
+tools/test.mjs
+tools/check.mjs

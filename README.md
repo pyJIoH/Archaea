@@ -1,12 +1,14 @@
 # Archaea 🧬 Ты — архея
 
-**EN.** Source of a 1:53 vertical animated short (in Russian) about how an archaeon and a bacterium teamed up about 2 billion years ago, and why we may be just a twig on the archaeal branch. Everything is procedural: Blender scenes written in Python, titles in Remotion, voice, music and sound effects from ElevenLabs. Written and rendered by Claude Opus 5.6 in Claude Code: the first version came from one prompt, followed by a few rounds of fixes. The videos themselves are not in this repo.
+**▶️ Смотреть / Watch:** [YouTube Shorts](https://www.youtube.com/shorts/jPMNsCFktRY) · [Instagram](https://www.instagram.com/p/DhRWqM0oZNF/)
+
+**EN.** Source of a 1:53 vertical animated short (in Russian) about how an archaeon and a bacterium teamed up about 2 billion years ago, and why we may be just a twig on the archaeal branch. Everything is procedural: Blender scenes written in Python, titles in Remotion, voice, music and sound effects from ElevenLabs. Written and rendered by Claude Opus 5.6 in Claude Code: the first version came from one prompt, followed by a few rounds of fixes. The video files are not in this repo: watch via the links above.
 
 ---
 
 Исходники вертикального мультика на 1:53 для Reels и Shorts: какой была Земля 3 млрд лет назад, кто испортил ей атмосферу кислородом, откуда взялись митохондрии и почему ветвей жизни, возможно, не три, а две.
 
-Ролик целиком сделан кодом. Сцены Blender написаны на Python, титры — на Remotion, голос, музыка и звуки созданы в ElevenLabs. Первую версию Claude Opus 5.6 сделал в Claude Code по одному промпту, потом было несколько раундов правок. Самих видео в репозитории нет.
+Ролик целиком сделан кодом. Сцены Blender написаны на Python, титры — на Remotion, голос, музыка и звуки созданы в ElevenLabs. Первую версию Claude Opus 5.6 сделал в Claude Code по одному промпту, потом было несколько раундов правок. Самих видеофайлов в репозитории нет, ролик можно посмотреть по ссылкам выше.
 
 ## Две версии
 
@@ -75,3 +77,7 @@ tools/final.sh archaea.mp4
 - Фигура человека: [Human Base Meshes](https://www.blender.org/download/demo-files/) от Blender, CC0.
 - Шрифты Unbounded и Rubik: SIL Open Font License, ставятся через npm.
 - Озвучка, музыка и эффекты созданы в ElevenLabs и в репозиторий не включены.
+
+## Лицензия
+
+[MIT](LICENSE). На материалы из раздела «Чужие материалы» действуют их собственные условия.
